@@ -13,9 +13,17 @@
     "gdt050579/AppCUI-rs",
     "RustJX/rustjx",
     "hylo-lang/hylo-new",
+    "GianIac/numax",
     "dbcli/cli_helpers"
   ],
   "pulls": [
+    {
+      "repo": "GianIac/numax",
+      "number": 276,
+      "title": "test(nx-sync): add property tests for PNCounter merge laws",
+      "mergedAt": "2026-12-22",
+      "language": "Rust"
+    },
     {
       "repo": "hylo-lang/hylo-new",
       "number": 747,

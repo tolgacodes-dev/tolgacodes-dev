@@ -10,7 +10,7 @@
     <picture>
       <source media="(max-width: 640px)" srcset="assets/terminal-narrow.svg">
       <source media="(min-width: 768px) and (max-width: 960px)" srcset="assets/terminal-narrow.svg">
-      <img src="assets/terminal.svg" alt="A terminal after the command ssh tolgacodes-dev. It says: Tolga. Useful software. Clear code. New possibilities with AI. Then it lists the 14 open source projects my work was merged into and what changed in each; the links below have the same list. Opens every merged pull request on GitHub.">
+      <img src="assets/terminal.svg" alt="A terminal after the command ssh tolgacodes-dev. It says: Tolga. Useful software. Clear code. New possibilities with AI. Then it lists the 15 open source projects my work was merged into and what changed in each; the links below have the same list. Opens every merged pull request on GitHub.">
     </picture>
   </a>
 </p>
@@ -47,6 +47,7 @@ I'm available for hire. Write to me on [X](https://x.com/tolgacodeai).
 | [gdt050579/AppCUI-rs](https://github.com/gdt050579/AppCUI-rs) | [New example: the PathFinder control](https://github.com/gdt050579/AppCUI-rs/pull/345) | Rust |
 | [RustJX/rustjx](https://github.com/RustJX/rustjx) | [cargo rustjx doctor checks the setup offline](https://github.com/RustJX/rustjx/pull/94) | Rust |
 | [hylo-lang/hylo-new](https://github.com/hylo-lang/hylo-new) | [No compiler crash on return in a subscript](https://github.com/hylo-lang/hylo-new/pull/747) | Swift |
+| [GianIac/numax](https://github.com/GianIac/numax) | [Property tests for the PNCounter merge laws](https://github.com/GianIac/numax/pull/276) | Rust |
 | [dbcli/cli\_helpers](https://github.com/dbcli/cli_helpers) | [Rows from map() no longer print empty](https://github.com/dbcli/cli_helpers/pull/127) | Python |
 
 <!-- links:end -->

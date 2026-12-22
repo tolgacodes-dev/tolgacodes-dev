@@ -66,6 +66,11 @@
       "short": "No crash on return in a subscript",
       "language": "Swift"
     },
+    "GianIac/numax#276": {
+      "text": "Property tests for the PNCounter merge laws",
+      "short": "Property tests for PNCounter merges",
+      "language": "Rust"
+    },
     "dbcli/cli_helpers#127": {
       "text": "Rows from map() no longer print empty",
       "language": "Python"
