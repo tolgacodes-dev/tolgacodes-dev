@@ -1,0 +1,111 @@
+{
+  "order": [
+    "laravel/laravel",
+    "symfony/symfony",
+    "adonisjs/core",
+    "pypa/pipx",
+    "kpdecker/jsdiff",
+    "jedib0t/go-pretty",
+    "gookit/color",
+    "spring1843/go-dsa",
+    "mannietech15/system-design-mastery",
+    "EschatiaLabs/localdive",
+    "gdt050579/AppCUI-rs",
+    "RustJX/rustjx",
+    "hylo-lang/hylo-new",
+    "dbcli/cli_helpers"
+  ],
+  "pulls": [
+    {
+      "repo": "hylo-lang/hylo-new",
+      "number": 747,
+      "title": "Fix crash on return statements in subscripts",
+      "mergedAt": "2026-12-22",
+      "language": "Swift"
+    },
+    {
+      "repo": "RustJX/rustjx",
+      "number": 94,
+      "title": "feat(cli): add offline diagnostics with cargo rustjx doctor",
+      "mergedAt": "2026-12-22",
+      "language": "Rust"
+    },
+    {
+      "repo": "gdt050579/AppCUI-rs",
+      "number": 345,
+      "title": "Add a PathFinder example that displays the selected path",
+      "mergedAt": "2026-12-19",
+      "language": "Rust"
+    },
+    {
+      "repo": "mannietech15/system-design-mastery",
+      "number": 180,
+      "title": "Ch 21: preserve non-UTF-8 query bytes in cache keys",
+      "mergedAt": "2026-12-19",
+      "language": "Python"
+    },
+    {
+      "repo": "spring1843/go-dsa",
+      "number": 286,
+      "title": "Document the city number range for CheapestFlights",
+      "mergedAt": "2026-12-19",
+      "language": "Go"
+    },
+    {
+      "repo": "EschatiaLabs/localdive",
+      "number": 153,
+      "title": "docs(i18n): clarify background listening in the Turkish README",
+      "mergedAt": "2026-12-18",
+      "language": "Python"
+    },
+    {
+      "repo": "adonisjs/core",
+      "number": 5189,
+      "title": "fix: return a failure exit code for invalid env:add types",
+      "mergedAt": "2026-12-14",
+      "language": "TypeScript"
+    },
+    {
+      "repo": "symfony/symfony",
+      "number": 68756,
+      "title": "[Validator] Fix the Turkish message for the Count divisibleBy constraint",
+      "mergedAt": "2026-12-05",
+      "language": "PHP"
+    },
+    {
+      "repo": "dbcli/cli_helpers",
+      "number": 127,
+      "title": "Preserve iterator rows during column type inference",
+      "mergedAt": "2026-11-25",
+      "language": "Python"
+    },
+    {
+      "repo": "gookit/color",
+      "number": 137,
+      "title": "Honor registered styles in Tag.Sprint and Tag.Sprintf",
+      "mergedAt": "2026-11-25",
+      "language": "Go"
+    },
+    {
+      "repo": "kpdecker/jsdiff",
+      "number": 756,
+      "title": "Avoid mutating patch options when defaulting context",
+      "mergedAt": "2026-11-25",
+      "language": "TypeScript"
+    },
+    {
+      "repo": "jedib0t/go-pretty",
+      "number": 471,
+      "title": "list: render nested HTML lists inside their parent items",
+      "mergedAt": "2026-11-24",
+      "language": "Go"
+    },
+    {
+      "repo": "laravel/laravel",
+      "number": 6891,
+      "title": "[13.x] Render JSON exceptions for the API root path",
+      "mergedAt": "2026-11-23",
+      "language": "Blade"
+    }
+  ]
+}

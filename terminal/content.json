@@ -1,0 +1,92 @@
+{
+  "author": "tolgacodes-dev",
+  "command": "ssh tolgacodes-dev",
+  "tagline": ["Useful software.", "Clear code.", "New possibilities with AI."],
+  "maxRows": 16,
+  "buttons": [
+    { "file": "button-portfolio.svg", "label": "Portfolio" },
+    { "file": "button-x.svg", "label": "X", "detail": "@tolgacodeai" },
+    { "file": "button-turkce.svg", "label": "Türkçe" }
+  ],
+  "changes": {
+    "laravel/laravel#6891": {
+      "text": "Errors at /api come back as JSON",
+      "language": "PHP",
+      "open": ["  GET /api", "- 404  text/html", "+ 404  application/json"]
+    },
+    "symfony/symfony#68756": {
+      "text": "Turkish validation message states the right rule",
+      "short": "Turkish message states the right rule",
+      "language": "PHP"
+    },
+    "adonisjs/core#5189": {
+      "text": "env:add exits with an error on an invalid type",
+      "short": "env:add exits with 1 on a bad type",
+      "language": "TypeScript"
+    },
+    "kpdecker/jsdiff#756": {
+      "text": "createPatch accepts frozen options",
+      "language": "TypeScript"
+    },
+    "jedib0t/go-pretty#471": {
+      "text": "Nested HTML lists stay inside their parent item",
+      "short": "Nested HTML lists stay in their item",
+      "language": "Go"
+    },
+    "gookit/color#137": {
+      "text": "Sprint and Sprintf keep registered styles",
+      "short": "Sprint keeps registered styles",
+      "language": "Go"
+    },
+    "spring1843/go-dsa#286": {
+      "text": "CheapestFlights states its city range",
+      "language": "Go"
+    },
+    "mannietech15/system-design-mastery#180": {
+      "text": "caf%E9 and caf%E8 get separate cache keys",
+      "short": "caf%E9 and caf%E8 cache separately",
+      "language": "Python"
+    },
+    "EschatiaLabs/localdive#153": {
+      "text": "Turkish README explains background listening",
+      "short": "Turkish README on background listening",
+      "language": "Python"
+    },
+    "gdt050579/AppCUI-rs#345": {
+      "text": "New example: the PathFinder control",
+      "language": "Rust"
+    },
+    "RustJX/rustjx#94": {
+      "text": "cargo rustjx doctor checks the setup offline",
+      "short": "New command: cargo rustjx doctor",
+      "language": "Rust"
+    },
+    "hylo-lang/hylo-new#747": {
+      "text": "No compiler crash on return in a subscript",
+      "short": "No crash on return in a subscript",
+      "language": "Swift"
+    },
+    "dbcli/cli_helpers#127": {
+      "text": "Rows from map() no longer print empty",
+      "language": "Python"
+    }
+  },
+  "coauthored": [
+    {
+      "repo": "pypa/pipx",
+      "number": 2499,
+      "mergedAt": "2026-11-23",
+      "text": "Cache purge reports what it could not remove",
+      "short": "Cache purge reports what stayed behind",
+      "language": "Python"
+    }
+  ],
+  "collaborating": [
+    {
+      "repo": "tahap0l/nobi",
+      "text": "Shows what your AI agent is about to run",
+      "short": "Shows what your AI agent will run",
+      "language": "Rust"
+    }
+  ]
+}
